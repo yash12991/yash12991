@@ -9,7 +9,7 @@
   <a href="https://github.com/yash12991?tab=repositories">All Repositories (44)</a>
 </p>
 
-B.Tech Computer Science student at **IIIT Kottayam** (`7.91 CGPA`) &amp; BS Data Science at **IIT Madras** (`8.84 CGPA`). Previously **Software Developer Intern at Kinople** (built LangChain + OR-Tools CP-SAT scheduling &amp; FAISS RAG on AWS). Solved **500+ DSA problems** (LeetCode `1636`, HackerRank `5★ C++`) and contributed to open source via **Hacktoberfest**.
+B.Tech Computer Science student at **IIIT Kottayam** (`7.91 CGPA`) &amp; BS Data Science at **IIT Madras** (`8.84 CGPA`). Focused on **Generative AI**, **Computer Vision**, **Full-Stack TypeScript**, and **Big Data**. Solved **500+ DSA problems** (LeetCode `1636`, HackerRank `5★ C++`) and contributed to open source via **Hacktoberfest**.
 
 <p align="center">
   <img src="./assets/craft.svg" alt="Core Engineering Areas" width="100%" />
@@ -29,14 +29,13 @@ B.Tech Computer Science student at **IIIT Kottayam** (`7.91 CGPA`) &amp; BS Data
 ### Technical Stack
 
 - **Languages:** Python, C++, TypeScript, JavaScript, SQL
-- **AI & Data:** LangChain, FAISS RAG, Computer Vision, OR-Tools, Apache Spark, HDFS, Power BI
-- **Web & Cloud:** React, Flask, Node.js, Express, MongoDB, AWS (Elastic Beanstalk, S3), Docker
+- **AI & Data:** Multimodal RAG, Computer Vision, Apache Spark, HDFS, Power BI, Excel
+- **Web & Cloud:** React, Node.js, Express, MongoDB, Docker, Git, Linux
 
 ### GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yash12991&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yash12991&theme=github_dark&hide_border=true&background=0d1117" height="160" alt="GitHub Streak" />
+  <img src="./assets/contributions.svg" alt="Verified GitHub Contributions and Language Breakdown" width="100%" />
 </p>
 
 <p align="center">
