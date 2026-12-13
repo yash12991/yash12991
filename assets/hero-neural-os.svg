@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#091021"/>
+      <stop offset="100%" stop-color="#070b18"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .blink { animation: blink 1.1s steps(2, start) infinite; }
+      .pulseSlow { animation: pulseSlow 4s ease-in-out infinite; transform-origin: 704px 204px; }
+      .spinSlow { animation: spinSlow 28s linear infinite; transform-origin: 704px 204px; }
+      .spinReverse { animation: spinReverse 20s linear infinite; transform-origin: 704px 204px; }
+      .dashFlow { stroke-dasharray: 6 6; animation: dashFlow 2.4s linear infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulseSlow { 0%, 100% { transform: scale(1); opacity: 0.85; } 50% { transform: scale(1.06); opacity: 1; } }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinReverse { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes dashFlow { to { stroke-dashoffset: -24; } }
+    </style>
+  </defs>
+
+  <!-- Base Card -->
+  <rect width="900" height="380" rx="18" fill="url(#bgGrad)"/>
+  <rect width="900" height="380" rx="18" fill="url(#grid)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="704" cy="204" r="170" fill="url(#glowCyan)"/>
+  <circle cx="190" cy="120" r="160" fill="url(#glowViolet)"/>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="898" height="378" rx="17" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Top OS Bar -->
+  <path d="M 1 18 Q 1 1 18 1 L 882 1 Q 899 1 899 18 L 899 38 L 1 38 Z" fill="#0b1224" fill-opacity="0.9"/>
+  <line x1="1" y1="38" x2="899" y2="38" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5f56"/>
+  <circle cx="42" cy="20" r="5" fill="#ffbd2e"/>
+  <circle cx="60" cy="20" r="5" fill="#27c93f"/>
+  <text x="82" y="24" class="mono" font-size="11.5" fill="#94a3b8" letter-spacing="1.2">YASH.OS // NEURAL MISSION CONTROL v2.6</text>
+
+  <!-- Live Status Pill -->
+  <rect x="652" y="10" width="228" height="20" rx="10" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.5"/>
+  <circle cx="666" cy="20" r="3.5" fill="#34d399" filter="url(#softGlow)">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="677" y="23.5" class="mono" font-size="9.5" fill="#6ee7b7" letter-spacing="0.7">OPEN TO SWE · AI · DATA ROLES</text>
+
+  <!-- Left Panel: Identity & Terminal -->
+  <text x="30" y="72" class="mono" font-size="10.5" fill="#38bdf8" letter-spacing="2">01 // OPERATOR PROFILE</text>
+  <text x="30" y="106" class="sans" font-size="27" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.3">Yash Prashant Sonawane</text>
+  <text x="30" y="129" class="sans" font-size="13" fill="#94a3b8">GenAI Engineer  ·  Full-Stack Architect  ·  Data &amp; Computer Vision Builder</text>
+
+  <!-- Terminal Window -->
+  <rect x="30" y="148" width="484" height="162" rx="10" fill="#040710" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+  <line x1="30" y1="170" x2="514" y2="170" stroke="#1e293b" stroke-width="1"/>
+  <text x="44" y="163" class="mono" font-size="10" fill="#64748b">zsh — yash12991@github:~</text>
+
+  <text x="44" y="192" class="mono" font-size="11.5" fill="#38bdf8">$</text>
+  <text x="58" y="192" class="mono" font-size="11.5" fill="#cbd5e1">whoami</text>
+  <text x="140" y="192" class="mono" font-size="11.5" fill="#94a3b8">→</text>
+  <text x="156" y="192" class="mono" font-size="11.5" fill="#e2e8f0">B.Tech CSE @ IIIT Kottayam</text>
+
+  <text x="44" y="216" class="mono" font-size="11.5" fill="#a855f7">$</text>
+  <text x="58" y="216" class="mono" font-size="11.5" fill="#cbd5e1">focus</text>
+  <text x="140" y="216" class="mono" font-size="11.5" fill="#94a3b8">→</text>
+  <text x="156" y="216" class="mono" font-size="11.5" fill="#e2e8f0">Multimodal RAG · Assistive CV · Big Data</text>
+
+  <text x="44" y="240" class="mono" font-size="11.5" fill="#10b981">$</text>
+  <text x="58" y="240" class="mono" font-size="11.5" fill="#cbd5e1">metrics</text>
+  <text x="140" y="240" class="mono" font-size="11.5" fill="#94a3b8">→</text>
+  <text x="156" y="240" class="mono" font-size="11.5" fill="#6ee7b7">700+ DSA · 44 Repos · Hacktoberfest '23–'25</text>
+
+  <text x="44" y="264" class="mono" font-size="11.5" fill="#f59e0b">$</text>
+  <text x="58" y="264" class="mono" font-size="11.5" fill="#cbd5e1">motto</text>
+  <text x="140" y="264" class="mono" font-size="11.5" fill="#94a3b8">→</text>
+  <text x="156" y="264" class="mono" font-size="11.5" fill="#fde68a">"Build with data. Scale with code."</text>
+
+  <text x="44" y="290" class="mono" font-size="11.5" fill="#38bdf8">$</text>
+  <text x="58" y="290" class="mono" font-size="11.5" fill="#e2e8f0">ship --mode=out-of-the-box</text>
+  <rect x="246" y="279" width="7" height="13" fill="#38bdf8" class="blink"/>
+
+  <!-- Bottom Stack Pills -->
+  <rect x="30" y="325" width="144" height="26" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="102" y="342" text-anchor="middle" class="mono" font-size="10.5" fill="#7dd3fc">PYTHON · C++ · TS</text>
+
+  <rect x="184" y="325" width="160" height="26" rx="6" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.4"/>
+  <text x="264" y="342" text-anchor="middle" class="mono" font-size="10.5" fill="#d8b4fe">GENAI · RAG · OPENCV</text>
+
+  <rect x="354" y="325" width="160" height="26" rx="6" fill="#0f172a" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="434" y="342" text-anchor="middle" class="mono" font-size="10.5" fill="#6ee7b7">SPARK · SQL · POWER BI</text>
+
+  <!-- Vertical Divider -->
+  <line x1="534" y1="60" x2="534" y2="352" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Right Panel: Animated Neural Constellation -->
+  <text x="554" y="72" class="mono" font-size="10.5" fill="#a855f7" letter-spacing="2">02 // NEURAL TOPOLOGY</text>
+
+  <!-- Rotating Orbit Rings -->
+  <circle cx="704" cy="204" r="108" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6" class="spinSlow"/>
+  <circle cx="704" cy="204" r="72" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="8 5" class="spinReverse"/>
+
+  <!-- Synapse Connections -->
+  <path id="syn1" d="M 704 204 L 598 122" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5" class="dashFlow"/>
+  <path id="syn2" d="M 704 204 L 810 122" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.5" class="dashFlow"/>
+  <path id="syn3" d="M 704 204 L 598 286" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5" class="dashFlow"/>
+  <path id="syn4" d="M 704 204 L 810 286" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.5" class="dashFlow"/>
+
+  <!-- Traveling Data Packets -->
+  <circle r="3.5" fill="#22d3ee" filter="url(#softGlow)">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 704 204 L 598 122"/>
+  </circle>
+  <circle r="3.5" fill="#c084fc" filter="url(#softGlow)">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M 810 122 L 704 204"/>
+  </circle>
+  <circle r="3.5" fill="#34d399" filter="url(#softGlow)">
+    <animateMotion dur="2.4s" repeatCount="indefinite" path="M 704 204 L 598 286"/>
+  </circle>
+  <circle r="3.5" fill="#fbbf24" filter="url(#softGlow)">
+    <animateMotion dur="2.8s" repeatCount="indefinite" path="M 810 286 L 704 204"/>
+  </circle>
+
+  <!-- Center Core Node -->
+  <g class="pulseSlow">
+    <circle cx="704" cy="204" r="34" fill="#091326" stroke="#38bdf8" stroke-width="2" filter="url(#softGlow)"/>
+    <circle cx="704" cy="204" r="26" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.6" stroke-width="1"/>
+  </g>
+  <text x="704" y="201" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f8fafc">YASH</text>
+  <text x="704" y="215" text-anchor="middle" class="mono" font-size="9" fill="#38bdf8">CORE.AI</text>
+
+  <!-- Node 1: GenAI & RAG -->
+  <rect x="550" y="96" width="96" height="44" rx="8" fill="#081224" stroke="#22d3ee" stroke-width="1.2"/>
+  <circle cx="563" cy="111" r="3" fill="#22d3ee"/>
+  <text x="572" y="114" class="mono" font-size="9.5" font-weight="700" fill="#e0f2fe">GENAI</text>
+  <text x="560" y="130" class="mono" font-size="8.5" fill="#7dd3fc">RAG · Agents</text>
+
+  <!-- Node 2: Computer Vision -->
+  <rect x="762" y="96" width="96" height="44" rx="8" fill="#081224" stroke="#a855f7" stroke-width="1.2"/>
+  <circle cx="775" cy="111" r="3" fill="#a855f7"/>
+  <text x="784" y="114" class="mono" font-size="9.5" font-weight="700" fill="#f3e8ff">VISION</text>
+  <text x="772" y="130" class="mono" font-size="8.5" fill="#d8b4fe">DL · Assistive</text>
+
+  <!-- Node 3: Full-Stack -->
+  <rect x="550" y="268" width="96" height="44" rx="8" fill="#081224" stroke="#10b981" stroke-width="1.2"/>
+  <circle cx="563" cy="283" r="3" fill="#10b981"/>
+  <text x="572" y="286" class="mono" font-size="9.5" font-weight="700" fill="#d1fae5">SYSTEMS</text>
+  <text x="560" y="302" class="mono" font-size="8.5" fill="#6ee7b7">MERN · Next</text>
+
+  <!-- Node 4: Big Data -->
+  <rect x="762" y="268" width="96" height="44" rx="8" fill="#081224" stroke="#f59e0b" stroke-width="1.2"/>
+  <circle cx="775" cy="283" r="3" fill="#f59e0b"/>
+  <text x="784" y="286" class="mono" font-size="9.5" font-weight="700" fill="#fef3c7">DATA</text>
+  <text x="772" y="302" class="mono" font-size="8.5" fill="#fcd34d">Spark · BI</text>
+
+  <!-- Footer Telemetry -->
+  <text x="704" y="352" text-anchor="middle" class="mono" font-size="9.5" fill="#64748b">LATENCY: 0ms  ·  MODE: CREATIVE_OVERDRIVE</text>
+</svg>
