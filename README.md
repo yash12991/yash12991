@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
+  <a href="https://yashsonawane.is-a.dev">Portfolio (yashsonawane.is-a.dev)</a> &nbsp;·&nbsp;
   <a href="mailto:Yash129912@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/yash12991/yash-portfolio">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.holopin.io/@yash12991#badges">Holopin Badges</a> &nbsp;·&nbsp;
   <a href="https://github.com/yash12991?tab=repositories">All Repositories (44)</a>
 </p>
 
-B.Tech Computer Science student at **IIIT Kottayam**, focused on **Software Engineering**, **Generative AI (RAG)**, and **Data Analytics**. Solved **700+ DSA problems** and contributed to open source across **Hacktoberfest (2023–2025)**.
+B.Tech Computer Science student at **IIIT Kottayam** (`7.91 CGPA`) &amp; BS Data Science at **IIT Madras** (`8.84 CGPA`). Previously **Software Developer Intern at Kinople** (built LangChain + OR-Tools CP-SAT scheduling &amp; FAISS RAG on AWS). Solved **500+ DSA problems** (LeetCode `1636`, HackerRank `5★ C++`) and contributed to open source via **Hacktoberfest**.
 
 <p align="center">
   <img src="./assets/craft.svg" alt="Core Engineering Areas" width="100%" />
@@ -29,14 +29,14 @@ B.Tech Computer Science student at **IIIT Kottayam**, focused on **Software Engi
 ### Technical Stack
 
 - **Languages:** Python, C++, TypeScript, JavaScript, SQL
-- **AI & Data:** Multimodal RAG, Computer Vision, Apache Spark, HDFS, Power BI, Excel
-- **Web & Tools:** React, Node.js, Express, MongoDB, Docker, Git, Linux
+- **AI & Data:** LangChain, FAISS RAG, Computer Vision, OR-Tools, Apache Spark, HDFS, Power BI
+- **Web & Cloud:** React, Flask, Node.js, Express, MongoDB, AWS (Elastic Beanstalk, S3), Docker
 
 ### GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=yash12991&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yash12991&theme=github-dark&hide_border=true&background=0d1117" height="160" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yash12991&theme=github_dark&hide_border=true&background=0d1117" height="160" alt="GitHub Streak" />
 </p>
 
 <p align="center">

@@ -32,7 +32,7 @@
   <text x="628" y="34" class="mono" font-size="11" fill="#d29922" letter-spacing="0.6">03 · DATA &amp; ALGORITHMS</text>
   <text x="628" y="62" class="sans" font-size="15" font-weight="600" fill="#f0f6fc">Distributed Analytics &amp; DSA</text>
   <text x="628" y="88" class="sans" font-size="12.5" fill="#8b949e">Engineered HDFS + Spark MLlib</text>
-  <text x="628" y="106" class="sans" font-size="12.5" fill="#8b949e">AQI forecasting pipelines, Power BI</text>
-  <text x="628" y="124" class="sans" font-size="12.5" fill="#8b949e">dashboards, and 700+ DSA solved.</text>
+  <text x="628" y="106" class="sans" font-size="12.5" fill="#8b949e">AQI forecasting, 500+ DSA solved</text>
+  <text x="628" y="124" class="sans" font-size="12.5" fill="#8b949e">(1636 LeetCode), and 5★ C++.</text>
   <text x="628" y="152" class="mono" font-size="10.5" fill="#6e7681">BigData-AirQuality · Hacktoberfest</text>
 </svg>
