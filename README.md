@@ -9,7 +9,7 @@
   <a href="https://github.com/yash12991?tab=repositories">All Repositories (44)</a>
 </p>
 
-B.Tech Computer Science student at **IIIT Kottayam** (`7.91 CGPA`) &amp; BS Data Science at **IIT Madras** (`8.84 CGPA`). Focused on **Generative AI**, **Computer Vision**, **Full-Stack TypeScript**, and **Big Data**. Solved **500+ DSA problems** (LeetCode `1636`, HackerRank `5★ C++`) and contributed to open source via **Hacktoberfest**.
+B.Tech Computer Science student at **IIIT Kottayam** (`8.02 CGPA`) &amp; BS Data Science at **IIT Madras** (`8.84 CGPA`). Focused on **Generative AI**, **Computer Vision**, **Full-Stack TypeScript**, and **Big Data**. Solved **500+ DSA problems** (LeetCode `1636`, HackerRank `5★ C++`) and contributed to open source via **Hacktoberfest**.
 
 <p align="center">
   <img src="./assets/craft.svg" alt="Core Engineering Areas" width="100%" />
