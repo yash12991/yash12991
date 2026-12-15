@@ -15,10 +15,17 @@ B.Tech Computer Science student at **IIIT Kottayam** (`7.91 CGPA`) &amp; BS Data
   <img src="./assets/craft.svg" alt="Core Engineering Areas" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://yashsonawane.is-a.dev">
+    <img src="./assets/portfolio-feature.svg" alt="Featured Portfolio — yashsonawane.is-a.dev" width="100%" />
+  </a>
+</p>
+
 ### Selected Work
 
 | Project | What it does | Stack | Link |
 | :--- | :--- | :--- | :--- |
+| **yash-portfolio** | Interactive 3D portfolio with AISIA (Gemini Live voice guide) | `TypeScript` `Cloudflare` `Gemini` | [Live](https://yashsonawane.is-a.dev) · [Repo](https://github.com/yash12991/yash-portfolio) |
 | **CurrenSight-AI** | Real-time deep learning currency perception for the visually impaired | `Python` `Computer Vision` | [Repository](https://github.com/yash12991/CurrenSight-AI) |
 | **RupeeScan-AI** | AI-powered Indian banknote denomination & accessibility assistant | `Python` `Deep Learning` | [Repository](https://github.com/yash12991/RupeeScan-AI) |
 | **MultimodelRag** | Multimodal Retrieval-Augmented Generation pipeline | `TypeScript` `RAG` `GenAI` | [Repository](https://github.com/yash12991/MultimodelRag) |
