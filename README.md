@@ -46,9 +46,21 @@ B.Tech Computer Science student at **IIIT Kottayam** (`8.02 CGPA`) &amp; BS Data
   <img src="./assets/contributions.svg" alt="Verified GitHub Contributions and Language Breakdown" width="100%" />
 </p>
 
+### Open Source & Badges
+
 <p align="center">
   <a href="https://neomjs.com/badges/yash12991-170126707/">
-    <img src="https://neomjs.com/badges/yash12991-170126707/card.svg" alt="Neo.mjs Contributor: @yash12991" />
+    <img src="https://neomjs.com/badges/yash12991-170126707/medal.svg" alt="Neo.mjs Contributor Medal: @yash12991" height="96" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://neomjs.com/badges/yash12991-170126707/">
+    <img src="https://neomjs.com/badges/yash12991-170126707/card.svg" alt="Neo.mjs Contributor Card: @yash12991" height="84" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://neomjs.com/badges/yash12991-170126707/">
+    <img src="https://neomjs.com/badges/yash12991-170126707/plate.svg" alt="Neo.mjs Contributor Plate: @yash12991" />
   </a>
 </p>
 
