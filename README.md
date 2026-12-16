@@ -6,6 +6,7 @@
   <a href="https://yashsonawane.is-a.dev">Portfolio (yashsonawane.is-a.dev)</a> &nbsp;·&nbsp;
   <a href="mailto:Yash129912@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://www.holopin.io/@yash12991#badges">Holopin Badges</a> &nbsp;·&nbsp;
+  <a href="https://neomjs.com/badges/yash12991-170126707/">Neo.mjs Badge</a> &nbsp;·&nbsp;
   <a href="https://github.com/yash12991?tab=repositories">All Repositories (44)</a>
 </p>
 
@@ -43,6 +44,12 @@ B.Tech Computer Science student at **IIIT Kottayam** (`8.02 CGPA`) &amp; BS Data
 
 <p align="center">
   <img src="./assets/contributions.svg" alt="Verified GitHub Contributions and Language Breakdown" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://neomjs.com/badges/yash12991-170126707/">
+    <img src="https://neomjs.com/badges/yash12991-170126707/card.svg" alt="Neo.mjs Contributor: @yash12991" />
+  </a>
 </p>
 
 <p align="center">
