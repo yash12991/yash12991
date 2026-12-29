@@ -3,14 +3,20 @@
 </p>
 
 <p align="center">
-  <a href="https://yashsonawane.is-a.dev">Portfolio (yashsonawane.is-a.dev)</a> &nbsp;·&nbsp;
-  <a href="mailto:Yash129912@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://www.holopin.io/@yash12991#badges">Holopin Badges</a> &nbsp;·&nbsp;
-  <a href="https://neomjs.com/badges/yash12991-170126707/">Neo.mjs Badge</a> &nbsp;·&nbsp;
-  <a href="https://github.com/yash12991?tab=repositories">All Repositories (44)</a>
+  <a href="https://yashsonawane.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-yashsonawane.is--a.dev-161b22?style=for-the-badge&labelColor=0d1117&logo=googlechrome&logoColor=58a6ff" alt="Portfolio" /></a>
+  <a href="mailto:Yash129912@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Connect-161b22?style=for-the-badge&labelColor=0d1117&logo=gmail&logoColor=3fb950" alt="Email" /></a>
+  <a href="https://www.holopin.io/@yash12991#badges"><img src="https://img.shields.io/badge/Holopin-Badges-161b22?style=for-the-badge&labelColor=0d1117&logo=githubsponsors&logoColor=bc8cff" alt="Holopin Badges" /></a>
+  <a href="https://neomjs.com/badges/yash12991-170126707/"><img src="https://img.shields.io/badge/Neo.mjs-Contributor-161b22?style=for-the-badge&labelColor=0d1117&logo=javascript&logoColor=d29922" alt="Neo.mjs Badge" /></a>
+  <a href="https://github.com/yash12991?tab=repositories"><img src="https://img.shields.io/badge/Repositories-44-161b22?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=f0f6fc" alt="All Repositories (44)" /></a>
 </p>
 
-B.Tech Computer Science student at **IIIT Kottayam** (`8.02 CGPA`) &amp; BS Data Science at **IIT Madras** (`8.84 CGPA`). Focused on **Generative AI**, **Computer Vision**, **Full-Stack TypeScript**, and **Big Data**. Solved **500+ DSA problems** (LeetCode `1636`, HackerRank `5★ C++`) and contributed to open source via **Hacktoberfest**.
+<p align="center">
+  Dual-degree Computer Science &amp; Data Science student focused on <strong>Generative AI</strong>, <strong>Computer Vision</strong>, <strong>Full-Stack TypeScript</strong>, and <strong>Big Data</strong> — turning complex systems into clean, practical software.
+</p>
+
+<p align="center">
+  <img src="./assets/credentials.svg" alt="Education, DSA, and Open Source Credentials" width="100%" />
+</p>
 
 <p align="center">
   <img src="./assets/craft.svg" alt="Core Engineering Areas" width="100%" />
@@ -36,9 +42,11 @@ B.Tech Computer Science student at **IIIT Kottayam** (`8.02 CGPA`) &amp; BS Data
 
 ### Technical Stack
 
-- **Languages:** Python, C++, TypeScript, JavaScript, SQL
-- **AI & Data:** Multimodal RAG, Computer Vision, Apache Spark, HDFS, Power BI, Excel
-- **Web & Cloud:** React, Node.js, Express, MongoDB, Docker, Git, Linux
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `C++` · `TypeScript` · `JavaScript` · `SQL` |
+| **AI & Data** | `Multimodal RAG` · `Computer Vision` · `Apache Spark` · `HDFS` · `Power BI` · `Excel` |
+| **Web & Cloud** | `React` · `Node.js` · `Express` · `MongoDB` · `Docker` · `Git` · `Linux` |
 
 ### GitHub Activity
 

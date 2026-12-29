@@ -1,27 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 148" width="900" height="148" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 162" width="900" height="162" fill="none">
   <defs>
+    <radialGradient id="coreGlow" cx="85%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#bc8cff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ctaBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="leftBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#bc8cff"/>
+    </linearGradient>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     </style>
   </defs>
 
-  <rect width="900" height="148" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect width="900" height="162" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect width="900" height="162" rx="12" fill="url(#coreGlow)"/>
 
-  <!-- Subtle Left Accent Bar -->
-  <rect x="0" y="20" width="3" height="108" rx="1.5" fill="#58a6ff"/>
+  <!-- Left Gradient Accent Bar -->
+  <rect x="0" y="22" width="3" height="118" rx="1.5" fill="url(#leftBar)"/>
 
-  <!-- Left Content -->
-  <text x="28" y="36" class="mono" font-size="11" fill="#58a6ff" letter-spacing="0.8">FEATURED · LIVE PORTFOLIO</text>
-  <text x="28" y="68" class="sans" font-size="22" font-weight="700" fill="#f0f6fc" letter-spacing="-0.3">yashsonawane.is-a.dev</text>
-  <text x="28" y="96" class="sans" font-size="14" fill="#8b949e">Interactive AI &amp; full-stack portfolio featuring a 3D neural core and AISIA,</text>
-  <text x="28" y="117" class="sans" font-size="14" fill="#8b949e">a Gemini Live voice guide grounded in my projects and engineering work.</text>
+  <!-- Eyebrow Pill -->
+  <g transform="translate(30, 24)">
+    <rect width="218" height="22" rx="11" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="0.9"/>
+    <circle cx="12" cy="11" r="2.8" fill="#58a6ff"/>
+    <text x="22" y="14.5" class="mono" font-size="9.8" font-weight="600" fill="#79c0ff" letter-spacing="0.6">FEATURED · LIVE PORTFOLIO</text>
+  </g>
 
-  <!-- Right Minimalist CTA & Emblem -->
-  <g transform="translate(696, 36)">
-    <circle cx="88" cy="18" r="14" stroke="#30363d" stroke-width="1"/>
-    <circle cx="88" cy="18" r="6" fill="#58a6ff" fill-opacity="0.2" stroke="#58a6ff" stroke-width="1.2"/>
-    <rect x="0" y="46" width="176" height="36" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="88" y="68.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#f0f6fc">Visit Live Site ↗</text>
+  <!-- Title & Copy -->
+  <text x="30" y="76" class="sans" font-size="25" font-weight="700" fill="#f0f6fc" letter-spacing="-0.4">yashsonawane.is-a.dev</text>
+  <text x="30" y="102" class="sans" font-size="13.5" fill="#8b949e">Interactive AI &amp; full-stack portfolio featuring a 3D neural core and AISIA,</text>
+  <text x="30" y="122" class="sans" font-size="13.5" fill="#8b949e">a Gemini Live voice guide grounded in my projects and engineering work.</text>
+
+  <!-- Stack tags -->
+  <g transform="translate(30, 134)">
+    <text x="0" y="11" class="mono" font-size="10" fill="#6e7681">TypeScript  ·  Cloudflare  ·  Gemini Live  ·  3D WebGL</text>
+  </g>
+
+  <!-- Right Orbital Neural Core Emblem + CTA -->
+  <g transform="translate(684, 24)">
+    <!-- Subtle neural core rings -->
+    <ellipse cx="94" cy="28" rx="34" ry="12" transform="rotate(-14 94 28)" stroke="#30363d" stroke-width="0.9"/>
+    <ellipse cx="94" cy="28" rx="28" ry="10" transform="rotate(24 94 28)" stroke="#58a6ff" stroke-opacity="0.4" stroke-width="0.9"/>
+    <circle cx="94" cy="28" r="10" fill="#58a6ff" fill-opacity="0.14" stroke="#58a6ff" stroke-width="1.2"/>
+    <circle cx="94" cy="28" r="3.5" fill="#79c0ff">
+      <animate attributeName="r" values="3;4.2;3" dur="3s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- CTA Button -->
+    <rect x="6" y="66" width="176" height="38" rx="9" fill="url(#ctaBg)" stroke="#58a6ff" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="94" y="89.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#f0f6fc">Visit Live Site ↗</text>
   </g>
 </svg>

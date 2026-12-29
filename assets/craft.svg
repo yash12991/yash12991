@@ -1,38 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="900" height="176" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 198" width="900" height="198" fill="none">
   <defs>
+    <linearGradient id="colBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.9"/>
+    </linearGradient>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     </style>
   </defs>
 
-  <rect width="900" height="176" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+  <rect width="900" height="198" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
 
-  <!-- Column 1 -->
-  <text x="28" y="34" class="mono" font-size="11" fill="#58a6ff" letter-spacing="0.6">01 · APPLIED AI &amp; VISION</text>
-  <text x="28" y="62" class="sans" font-size="15" font-weight="600" fill="#f0f6fc">Assistive CV &amp; Multimodal RAG</text>
-  <text x="28" y="88" class="sans" font-size="12.5" fill="#8b949e">Built real-time currency recognition</text>
-  <text x="28" y="106" class="sans" font-size="12.5" fill="#8b949e">for visually impaired users and</text>
-  <text x="28" y="124" class="sans" font-size="12.5" fill="#8b949e">multimodal retrieval workflows.</text>
-  <text x="28" y="152" class="mono" font-size="10.5" fill="#6e7681">CurrenSight-AI · MultimodelRag</text>
+  <!-- Column 1: Applied AI & Vision -->
+  <g transform="translate(14, 14)">
+    <rect width="282" height="170" rx="9" fill="url(#colBg)" stroke="#21262d" stroke-width="1"/>
+    <rect x="0" y="0" width="282" height="2.5" rx="1.25" fill="#58a6ff"/>
+    <rect x="18" y="18" width="26" height="26" rx="6" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.3" stroke-width="0.8"/>
+    <circle cx="31" cy="31" r="4.2" stroke="#58a6ff" stroke-width="1.3"/>
+    <circle cx="31" cy="31" r="1.4" fill="#58a6ff"/>
+    <text x="54" y="34" class="mono" font-size="10.2" font-weight="600" fill="#58a6ff" letter-spacing="0.5">01 · APPLIED AI &amp; CV</text>
 
-  <line x1="300" y1="22" x2="300" y2="154" stroke="#21262d" stroke-width="1"/>
+    <text x="18" y="68" class="sans" font-size="15.5" font-weight="600" fill="#f0f6fc">Assistive CV &amp; RAG</text>
+    <text x="18" y="92" class="sans" font-size="12.5" fill="#8b949e">Real-time currency recognition for</text>
+    <text x="18" y="110" class="sans" font-size="12.5" fill="#8b949e">visually impaired users and</text>
+    <text x="18" y="128" class="sans" font-size="12.5" fill="#8b949e">multimodal retrieval pipelines.</text>
 
-  <!-- Column 2 -->
-  <text x="328" y="34" class="mono" font-size="11" fill="#3fb950" letter-spacing="0.6">02 · FULL-STACK ENGINEERING</text>
-  <text x="328" y="62" class="sans" font-size="15" font-weight="600" fill="#f0f6fc">Production Web Applications</text>
-  <text x="328" y="88" class="sans" font-size="12.5" fill="#8b949e">Shipped type-safe healthcare and</text>
-  <text x="328" y="106" class="sans" font-size="12.5" fill="#8b949e">full-stack MERN apps with clean</text>
-  <text x="328" y="124" class="sans" font-size="12.5" fill="#8b949e">REST APIs and responsive UIs.</text>
-  <text x="328" y="152" class="mono" font-size="10.5" fill="#6e7681">SavitaHospital-Prod · ExTrackify</text>
+    <rect x="18" y="142" width="110" height="20" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+    <text x="73" y="155.5" text-anchor="middle" class="mono" font-size="9.5" fill="#c9d1d9">CurrenSight-AI</text>
+    <rect x="134" y="142" width="102" height="20" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+    <text x="185" y="155.5" text-anchor="middle" class="mono" font-size="9.5" fill="#c9d1d9">MultimodelRag</text>
+  </g>
 
-  <line x1="600" y1="22" x2="600" y2="154" stroke="#21262d" stroke-width="1"/>
+  <!-- Column 2: Full-Stack Engineering -->
+  <g transform="translate(309, 14)">
+    <rect width="282" height="170" rx="9" fill="url(#colBg)" stroke="#21262d" stroke-width="1"/>
+    <rect x="0" y="0" width="282" height="2.5" rx="1.25" fill="#3fb950"/>
+    <rect x="18" y="18" width="26" height="26" rx="6" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.3" stroke-width="0.8"/>
+    <path d="M26 27l-3.2 4 3.2 4M36 27l3.2 4-3.2 4M32.2 25.5l-2.4 11" stroke="#3fb950" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="54" y="34" class="mono" font-size="10.2" font-weight="600" fill="#3fb950" letter-spacing="0.5">02 · FULL-STACK WEB</text>
 
-  <!-- Column 3 -->
-  <text x="628" y="34" class="mono" font-size="11" fill="#d29922" letter-spacing="0.6">03 · DATA &amp; ALGORITHMS</text>
-  <text x="628" y="62" class="sans" font-size="15" font-weight="600" fill="#f0f6fc">Distributed Analytics &amp; DSA</text>
-  <text x="628" y="88" class="sans" font-size="12.5" fill="#8b949e">Engineered HDFS + Spark MLlib</text>
-  <text x="628" y="106" class="sans" font-size="12.5" fill="#8b949e">AQI forecasting, 500+ DSA solved</text>
-  <text x="628" y="124" class="sans" font-size="12.5" fill="#8b949e">(1636 LeetCode), and 5★ C++.</text>
-  <text x="628" y="152" class="mono" font-size="10.5" fill="#6e7681">BigData-AirQuality · Hacktoberfest</text>
+    <text x="18" y="68" class="sans" font-size="15.5" font-weight="600" fill="#f0f6fc">Production Web Apps</text>
+    <text x="18" y="92" class="sans" font-size="12.5" fill="#8b949e">Type-safe healthcare platforms and</text>
+    <text x="18" y="110" class="sans" font-size="12.5" fill="#8b949e">MERN applications with clean REST</text>
+    <text x="18" y="128" class="sans" font-size="12.5" fill="#8b949e">APIs and responsive interfaces.</text>
+
+    <rect x="18" y="142" width="128" height="20" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+    <text x="82" y="155.5" text-anchor="middle" class="mono" font-size="9.5" fill="#c9d1d9">SavitaHospital-Prod</text>
+    <rect x="152" y="142" width="106" height="20" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+    <text x="205" y="155.5" text-anchor="middle" class="mono" font-size="9.5" fill="#c9d1d9">yash-portfolio</text>
+  </g>
+
+  <!-- Column 3: Data & Algorithms -->
+  <g transform="translate(604, 14)">
+    <rect width="282" height="170" rx="9" fill="url(#colBg)" stroke="#21262d" stroke-width="1"/>
+    <rect x="0" y="0" width="282" height="2.5" rx="1.25" fill="#d29922"/>
+    <rect x="18" y="18" width="26" height="26" rx="6" fill="#d29922" fill-opacity="0.12" stroke="#d29922" stroke-opacity="0.3" stroke-width="0.8"/>
+    <rect x="25" y="32" width="2.6" height="5.5" rx="1" fill="#d29922"/>
+    <rect x="29.7" y="27.5" width="2.6" height="10" rx="1" fill="#d29922"/>
+    <rect x="34.4" y="24.5" width="2.6" height="13" rx="1" fill="#d29922"/>
+    <text x="54" y="34" class="mono" font-size="10.2" font-weight="600" fill="#d29922" letter-spacing="0.5">03 · DATA &amp; SYSTEMS</text>
+
+    <text x="18" y="68" class="sans" font-size="15.5" font-weight="600" fill="#f0f6fc">Analytics &amp; Algorithms</text>
+    <text x="18" y="92" class="sans" font-size="12.5" fill="#8b949e">Distributed HDFS + Spark MLlib</text>
+    <text x="18" y="110" class="sans" font-size="12.5" fill="#8b949e">AQI forecasting, 500+ DSA solved,</text>
+    <text x="18" y="128" class="sans" font-size="12.5" fill="#8b949e">and competitive problem solving.</text>
+
+    <rect x="18" y="142" width="124" height="20" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+    <text x="80" y="155.5" text-anchor="middle" class="mono" font-size="9.5" fill="#c9d1d9">BigData-AirQuality</text>
+    <rect x="148" y="142" width="96" height="20" rx="5" fill="#161b22" stroke="#30363d" stroke-width="0.8"/>
+    <text x="196" y="155.5" text-anchor="middle" class="mono" font-size="9.5" fill="#c9d1d9">Hacktoberfest</text>
+  </g>
 </svg>
