@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 162" width="900" height="162" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 154" width="900" height="154" fill="none">
   <defs>
-    <radialGradient id="coreGlow" cx="85%" cy="50%" r="36%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#bc8cff" stop-opacity="0.06"/>
+    <radialGradient id="coreGlow" cx="88%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#bc8cff" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="ctaBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.24"/>
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#161b22"/>
     </linearGradient>
     <linearGradient id="leftBar" x1="0" y1="0" x2="0" y2="1">
@@ -19,41 +19,30 @@
     </style>
   </defs>
 
-  <rect width="900" height="162" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
-  <rect width="900" height="162" rx="12" fill="url(#coreGlow)"/>
+  <rect width="900" height="154" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect width="900" height="154" rx="12" fill="url(#coreGlow)"/>
 
   <!-- Left Gradient Accent Bar -->
-  <rect x="0" y="22" width="3" height="118" rx="1.5" fill="url(#leftBar)"/>
+  <rect x="0" y="20" width="3" height="114" rx="1.5" fill="url(#leftBar)"/>
 
   <!-- Eyebrow Pill -->
-  <g transform="translate(30, 24)">
+  <g transform="translate(30, 22)">
     <rect width="218" height="22" rx="11" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="0.9"/>
     <circle cx="12" cy="11" r="2.8" fill="#58a6ff"/>
     <text x="22" y="14.5" class="mono" font-size="9.8" font-weight="600" fill="#79c0ff" letter-spacing="0.6">FEATURED · LIVE PORTFOLIO</text>
   </g>
 
   <!-- Title & Copy -->
-  <text x="30" y="76" class="sans" font-size="25" font-weight="700" fill="#f0f6fc" letter-spacing="-0.4">yashsonawane.is-a.dev</text>
-  <text x="30" y="102" class="sans" font-size="13.5" fill="#8b949e">Interactive AI &amp; full-stack portfolio featuring a 3D neural core and AISIA,</text>
-  <text x="30" y="122" class="sans" font-size="13.5" fill="#8b949e">a Gemini Live voice guide grounded in my projects and engineering work.</text>
+  <text x="30" y="72" class="sans" font-size="25" font-weight="700" fill="#f0f6fc" letter-spacing="-0.4">yashsonawane.is-a.dev</text>
+  <text x="30" y="98" class="sans" font-size="13.5" fill="#b1bac4">Interactive AI &amp; full-stack portfolio featuring a 3D neural core and AISIA,</text>
+  <text x="30" y="117" class="sans" font-size="13.5" fill="#b1bac4">a Gemini Live voice guide grounded in my projects and engineering work.</text>
 
   <!-- Stack tags -->
-  <g transform="translate(30, 134)">
-    <text x="0" y="11" class="mono" font-size="10" fill="#6e7681">TypeScript  ·  Cloudflare  ·  Gemini Live  ·  3D WebGL</text>
-  </g>
+  <text x="30" y="138" class="mono" font-size="10.2" fill="#8b949e">TypeScript  ·  Cloudflare  ·  Gemini Live  ·  3D WebGL</text>
 
-  <!-- Right Orbital Neural Core Emblem + CTA -->
-  <g transform="translate(684, 24)">
-    <!-- Subtle neural core rings -->
-    <ellipse cx="94" cy="28" rx="34" ry="12" transform="rotate(-14 94 28)" stroke="#30363d" stroke-width="0.9"/>
-    <ellipse cx="94" cy="28" rx="28" ry="10" transform="rotate(24 94 28)" stroke="#58a6ff" stroke-opacity="0.4" stroke-width="0.9"/>
-    <circle cx="94" cy="28" r="10" fill="#58a6ff" fill-opacity="0.14" stroke="#58a6ff" stroke-width="1.2"/>
-    <circle cx="94" cy="28" r="3.5" fill="#79c0ff">
-      <animate attributeName="r" values="3;4.2;3" dur="3s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- CTA Button -->
-    <rect x="6" y="66" width="176" height="38" rx="9" fill="url(#ctaBg)" stroke="#58a6ff" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="94" y="89.5" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#f0f6fc">Visit Live Site ↗</text>
+  <!-- Centered Right CTA Button -->
+  <g transform="translate(684, 57)">
+    <rect width="186" height="40" rx="9" fill="url(#ctaBg)" stroke="#58a6ff" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="93" y="24.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#f0f6fc">Visit Live Site ↗</text>
   </g>
 </svg>

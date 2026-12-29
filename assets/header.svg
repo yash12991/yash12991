@@ -54,7 +54,7 @@
     <circle cx="14" cy="12" r="3" fill="#58a6ff"/>
     <text x="25" y="16" class="mono" font-size="10.5" font-weight="600" fill="#c9d1d9" letter-spacing="0.6">YASH PRASHANT SONAWANE</text>
     <text x="196" y="16" class="mono" font-size="10.5" fill="#6e7681">·</text>
-    <text x="208" y="16" class="mono" font-size="10.5" fill="#8b949e" letter-spacing="0.4">IIITK &amp; IITM</text>
+    <text x="208" y="16" class="mono" font-size="10.5" fill="#b1bac4" letter-spacing="0.4">IIITK &amp; IITM</text>
   </g>
 
   <!-- Hero Headline -->
@@ -62,59 +62,56 @@
   <text x="38" y="146" class="sans" font-size="36" font-weight="700" fill="#f0f6fc" letter-spacing="-0.9">&amp; Data Engineer.</text>
 
   <!-- Subtitle -->
-  <text x="38" y="180" class="sans" font-size="15.5" font-weight="400" fill="#8b949e">Building practical AI &amp; computer vision systems, scalable</text>
-  <text x="38" y="202" class="sans" font-size="15.5" font-weight="400" fill="#8b949e">data pipelines, and production TypeScript web apps.</text>
+  <text x="38" y="180" class="sans" font-size="15.5" font-weight="400" fill="#b1bac4">Building practical AI &amp; computer vision systems, scalable</text>
+  <text x="38" y="202" class="sans" font-size="15.5" font-weight="400" fill="#b1bac4">data pipelines, and production TypeScript web apps.</text>
 
   <!-- Availability Pill -->
   <g transform="translate(38, 224)">
-    <rect width="268" height="30" rx="15" fill="#161b22" stroke="#2ea043" stroke-opacity="0.45" stroke-width="1"/>
+    <rect width="272" height="30" rx="15" fill="#161b22" stroke="#2ea043" stroke-opacity="0.5" stroke-width="1"/>
     <circle cx="16" cy="15" r="7" fill="#3fb950" fill-opacity="0.16">
       <animate attributeName="r" values="5;8;5" dur="2.6s" repeatCount="indefinite"/>
       <animate attributeName="fill-opacity" values="0.28;0.06;0.28" dur="2.6s" repeatCount="indefinite"/>
     </circle>
     <circle cx="16" cy="15" r="3.5" fill="#3fb950"/>
-    <text x="30" y="19" class="mono" font-size="11.5" font-weight="500" fill="#c9d1d9">Open to SWE, GenAI &amp; Data roles</text>
+    <text x="30" y="19" class="mono" font-size="11.5" font-weight="500" fill="#e6edf3">Open to SWE, GenAI &amp; Data roles</text>
   </g>
 
   <!-- Right Vertical Connector Line -->
   <line x1="596" y1="36" x2="596" y2="244" stroke="#21262d" stroke-width="1" stroke-dasharray="3 4"/>
 
-  <!-- Right Layered Domain Cards -->
-  <g transform="translate(622, 42)">
+  <!-- Right Aligned Domain Cards -->
+  <g transform="translate(626, 42)">
     <!-- Card 1 -->
-    <g transform="translate(22, 0)">
-      <rect width="220" height="56" rx="10" fill="url(#cardSurface)" stroke="#30363d" stroke-width="1"/>
+    <g transform="translate(0, 0)">
+      <rect width="236" height="56" rx="10" fill="url(#cardSurface)" stroke="#30363d" stroke-width="1"/>
       <rect x="0" y="12" width="2.5" height="32" rx="1.25" fill="#58a6ff"/>
-      <rect x="14" y="14" width="28" height="28" rx="7" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.3" stroke-width="0.8"/>
-      <!-- Minimal eye/node icon -->
+      <rect x="14" y="14" width="28" height="28" rx="7" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="0.8"/>
       <circle cx="28" cy="28" r="4.5" stroke="#58a6ff" stroke-width="1.3"/>
       <circle cx="28" cy="28" r="1.6" fill="#58a6ff"/>
-      <text x="52" y="25" class="sans" font-size="13" font-weight="600" fill="#f0f6fc">Applied AI &amp; Vision</text>
-      <text x="52" y="42" class="mono" font-size="10.2" fill="#8b949e">RAG · PyTorch · OpenCV</text>
+      <text x="52" y="25" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">Applied AI &amp; Vision</text>
+      <text x="52" y="42" class="mono" font-size="10.8" fill="#b1bac4">RAG · PyTorch · OpenCV</text>
     </g>
 
     <!-- Card 2 -->
-    <g transform="translate(11, 70)">
-      <rect width="220" height="56" rx="10" fill="url(#cardSurface)" stroke="#30363d" stroke-width="1"/>
+    <g transform="translate(0, 70)">
+      <rect width="236" height="56" rx="10" fill="url(#cardSurface)" stroke="#30363d" stroke-width="1"/>
       <rect x="0" y="12" width="2.5" height="32" rx="1.25" fill="#3fb950"/>
-      <rect x="14" y="14" width="28" height="28" rx="7" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.3" stroke-width="0.8"/>
-      <!-- Minimal layers/code icon -->
+      <rect x="14" y="14" width="28" height="28" rx="7" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.35" stroke-width="0.8"/>
       <path d="M23 24l-3.5 4 3.5 4M33 24l3.5 4-3.5 4M29.2 22.5l-2.4 11" stroke="#3fb950" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="52" y="25" class="sans" font-size="13" font-weight="600" fill="#f0f6fc">Full-Stack Web</text>
-      <text x="52" y="42" class="mono" font-size="10.2" fill="#8b949e">TypeScript · React · Node</text>
+      <text x="52" y="25" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">Full-Stack Web</text>
+      <text x="52" y="42" class="mono" font-size="10.8" fill="#b1bac4">TypeScript · React · Node</text>
     </g>
 
     <!-- Card 3 -->
     <g transform="translate(0, 140)">
-      <rect width="220" height="56" rx="10" fill="url(#cardSurface)" stroke="#30363d" stroke-width="1"/>
+      <rect width="236" height="56" rx="10" fill="url(#cardSurface)" stroke="#30363d" stroke-width="1"/>
       <rect x="0" y="12" width="2.5" height="32" rx="1.25" fill="#d29922"/>
-      <rect x="14" y="14" width="28" height="28" rx="7" fill="#d29922" fill-opacity="0.12" stroke="#d29922" stroke-opacity="0.3" stroke-width="0.8"/>
-      <!-- Minimal bar chart icon -->
+      <rect x="14" y="14" width="28" height="28" rx="7" fill="#d29922" fill-opacity="0.12" stroke="#d29922" stroke-opacity="0.35" stroke-width="0.8"/>
       <rect x="22" y="29" width="2.8" height="6" rx="1" fill="#d29922"/>
       <rect x="26.6" y="24" width="2.8" height="11" rx="1" fill="#d29922"/>
       <rect x="31.2" y="21" width="2.8" height="14" rx="1" fill="#d29922"/>
-      <text x="52" y="25" class="sans" font-size="13" font-weight="600" fill="#f0f6fc">Data &amp; Systems</text>
-      <text x="52" y="42" class="mono" font-size="10.2" fill="#8b949e">Spark · SQL · 500+ DSA</text>
+      <text x="52" y="25" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">Data &amp; Systems</text>
+      <text x="52" y="42" class="mono" font-size="10.8" fill="#b1bac4">Spark · SQL · 500+ DSA</text>
     </g>
   </g>
 </svg>
